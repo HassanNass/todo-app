@@ -1,6 +1,6 @@
 import TaskItem from "./TaskItem"
 
-function TaskList({ taskList, onDelete }) {
+function TaskList({ taskList, onDelete, onToggle }) {
 
 	return (
 		<ul className="to-do-list">
@@ -9,6 +9,7 @@ function TaskList({ taskList, onDelete }) {
 						 key={task.id}
 						 task={task}
 						 onDelete={onDelete}
+						 onToggle={onToggle}
 				/>
 			))}
 		</ul>
