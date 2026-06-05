@@ -1,13 +1,14 @@
 import './App.css'
 import TaskInput from './TaskInput'
 import { useState } from 'react'
+import TaskList from './TaskList';
 
 function App() {
-  const [taskList, setTaskList] = useState([]);
+  const [tasksList, setTasksList] = useState([]);
 
   function handleAddTask(taskText) {
     if (taskText) {
-      setTaskList([...taskList, { id: Date.now(), task: taskText, isFinished: false}]);
+      setTasksList([...tasksList, { id: Date.now(), task: taskText, isFinished: false}]);
     }
   }
 
@@ -15,6 +16,7 @@ function App() {
     <div className="container">
       <h1>To-Do List</h1>
       <TaskInput onAdd={handleAddTask}/>
+      <TaskList taskList={tasksList}/>
     </div>
   )
 }
