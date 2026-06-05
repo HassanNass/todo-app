@@ -12,11 +12,17 @@ function App() {
     }
   }
 
+  function handleDeleteTask(id) {
+    setTasksList(tasksList.filter(task => task.id !== id));
+  }
+
   return (
     <div className="container">
       <h1>To-Do List</h1>
       <TaskInput onAdd={handleAddTask}/>
-      <TaskList taskList={tasksList}/>
+      <TaskList taskList={tasksList}
+                onDelete={handleDeleteTask}
+      />
     </div>
   )
 }
