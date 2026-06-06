@@ -1,16 +1,30 @@
-# React + Vite
+# To-Do List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based To-Do List application that enables users to efficiently manage their tasks. Users can add new tasks, mark tasks as completed, and remove tasks from the list as needed.
 
-Currently, two official plugins are available:
+## What I Learned
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Through this project, I strengthened my understanding of React state management using the useState hook. I gained practical experience in managing dynamic user interactions and updating the user interface based on state changes. Additionally, I learned how to effectively pass data and functions between parent and child components using props, improving component communication and reusability.
 
-## React Compiler
+## Prerequisites
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Node.js (version 18 or later recommended)
+- npm (included with Node.js)
 
-## Expanding the ESLint configuration
+## How to run it locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+To run this project on your local machine:
+
+- Clone the repository:
+	git clone https://github.com/HassanNass/todo-app.git
+
+- Navigate to the project directory:
+	cd todo-app
+
+- Install dependencies:
+	npm install
+
+- Start the development server:
+
+	npm run dev
+	Open your browser and visit the URL displayed in the terminal (typically http://localhost:5173 for Vite projects).
