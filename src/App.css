@@ -1,4 +1,68 @@
+.container {
+	max-width: 500px;
+	padding: 50px;
+	background-color: #FFF;
+	box-shadow: 2px 2px 6px gray;
+	margin: 100px auto;
+}
+
+h1 {
+	margin-bottom: 60px;
+	color:hsl(0, 0%, 20%);
+	text-align: center;
+}
+
+.input-container {
+	display: flex;
+	margin-bottom: 50px;
+}
+
+.input-text {
+	flex: 1;
+	padding: 8px;
+	border: solid 1px grey;
+	border-radius: 8px;
+	font-size: 1.4rem;
+}
+
+.btn-add {
+	background-color:lightseagreen;
+	color: white;
+	padding: 10px 20px;
+	font-size:large;
+	margin-left: 10px;
+	cursor: pointer;
+	border: none;
+	border-radius: 8px;
+}
+
+.to-do-list {
+	list-style: none;
+}
+
+.item-container {
+	display: flex;
+	margin: 0 10px 20px;
+	align-items: center;
+}
+
+.task-text {
+	flex: 1;
+	margin-left: 10px;
+	font-size: 1.3rem;
+}
+
 .completed {
 	text-decoration: line-through;
 	opacity: 0.5;
+}
+
+.btn-delete {
+	color: white;
+	background-color:crimson;
+	font-size: large;
+	padding: 10px 20px;
+	cursor: pointer;
+	border: none;
+	border-radius: 8px;
 }
